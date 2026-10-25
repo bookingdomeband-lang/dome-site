@@ -60,5 +60,15 @@
     "link": null,
     "linkLabel": null,
     "archived": false
+  },
+  {
+    "id": "Nirvana 3",
+    "date": "2026-10-24",
+    "day": "25",
+    "month": "Octobre 2026",
+    "venue": "Nirvana Pub",
+    "location": "Nancy - Ishtar Ascent & Zero Dawn",
+    "link": null,
+    "linkLabel": null
   }
 ]
