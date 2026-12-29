@@ -72,5 +72,15 @@
     "location": "Nancy - Ishtar Ascent & Zero Dawn",
     "link": null,
     "linkLabel": null
+  },
+  {
+    "id": "skateshop",
+    "date": "2027-01-23",
+    "day": "23",
+    "month": "Janvier 2027",
+    "venue": "Division Skateshop",
+    "location": "Epinal - Livfal",
+    "link": null,
+    "linkLabel": null
   }
 ]
