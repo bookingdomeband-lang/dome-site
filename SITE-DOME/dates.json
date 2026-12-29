@@ -7,7 +7,8 @@
     "venue": "Nirvana Pub",
     "location": "Nancy - avec The Soul of Bushido & Insomnia",
     "link": null,
-    "linkLabel": null
+    "linkLabel": null,
+    "archived": true
   },
   {
     "id": "demilune",
@@ -27,7 +28,8 @@
     "venue": "Shamrock",
     "location": "Thionville",
     "link": null,
-    "linkLabel": null
+    "linkLabel": null,
+    "archived": true
   },
   {
     "id": "metalenseille",
